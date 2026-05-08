@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Search Filter</title>
+
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+
+<body>
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+
+        <!-- TITLE -->
+        <div class="title">
+            <h1>Live Search Filter</h1>
+            <p>Search your favorite fruits instantly</p>
+        </div>
+
+        <!-- SEARCH BOX -->
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+            <input
+                type="text"
+                id="searchBox"
+                placeholder="Search fruits..."
+            >
+        </div>
+
+        <!-- ITEM LIST -->
+        <ul class="item-list" id="itemList">
+
+            <li>🍎 Apple</li>
+            <li>🍌 Banana</li>
+            <li>🍊 Orange</li>
+            <li>🥭 Mango</li>
+            <li>🍍 Pineapple</li>
+            <li>🍇 Grapes</li>
+            <li>🍉 Watermelon</li>
+            <li>🍓 Strawberry</li>
+            <li>🥝 Kiwi</li>
+            <li>🍒 Cherry</li>
+            <li>🍑 Peach</li>
+            <li>🍐 Pear</li>
+            <li>🍋 Lemon</li>
+            <li>🥥 Coconut</li>
+            <li>🍈 Melon</li>
+
+        </ul>
+
+        <!-- NO RESULTS MESSAGE -->
+        <p id="noResults">
+            No results found
+        </p>
+
+    </div>
+
+    <!-- External Javascript File -->
+    <script src="interactivity.js"></script>
+
+</body>
+</html>
